@@ -1,5 +1,9 @@
 # gedit_recover.py
 
+[![GitHub](https://img.shields.io/github/license/onionmixer/gedit-recover)](https://github.com/onionmixer/gedit-recover)
+
+**Repository:** https://github.com/onionmixer/gedit-recover
+
 gedit 프로세스의 ELF core dump 파일에서 열려있던 탭의 텍스트를 복구하는 도구.
 
 GTK3 내부의 `GtkTextBTree` 자료구조를 직접 추적하여 탭 단위로 원본 줄 순서를 유지한 채 텍스트를 복원한다.
