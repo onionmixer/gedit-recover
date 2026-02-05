@@ -1,0 +1,15 @@
+# Core dump files
+*.core
+*.core.*
+gedit_core.*
+
+# Extracted segments
+segments/
+
+# Recovered text (may contain sensitive data)
+recovered/
+
+# Intermediate analysis artifacts
+*.json
+*_strings*.txt
+heap_strings.txt
