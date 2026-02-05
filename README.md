@@ -174,4 +174,4 @@ Files saved to /home/onion/zz/recovered/
 
 ## 라이선스
 
-MIT
+이 프로젝트는 [GNU General Public License v3.0](LICENSE) 하에 배포됩니다.
